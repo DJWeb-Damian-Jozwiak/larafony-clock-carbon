@@ -591,10 +591,7 @@ final readonly class CarbonInstant implements Castable, Stringable
      */
     public function getTimezone(): DateTimeZone
     {
-        /** @var DateTimeZone $timezone */
-        $timezone = $this->carbon->getTimezone();
-
-        return $timezone;
+        return $this->carbon->getTimezone();
     }
 
     /**

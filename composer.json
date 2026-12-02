@@ -10,8 +10,8 @@
         }
     ],
     "require": {
-        "php": "^8.5",
-        "larafony/core": "^2.2",
+        "php": "^8.6",
+        "larafony/core": "^3.0",
         "nesbot/carbon": "^3.8"
     },
     "require-dev": {
